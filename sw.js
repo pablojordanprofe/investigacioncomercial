@@ -1,8 +1,8 @@
-/* Proyecto PJP · service worker · versión 20261228-213515
+/* Proyecto PJP · service worker · versión 20261228-215526
    Guarda la portada, las unidades (siguen cifradas) y las tipografías para usar la web sin conexión.
    Páginas: primero la red (para ver siempre lo último) y, si no hay conexión, la copia guardada. */
-const V = 'pjo-20261228-213515';
-const CORE = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "fonts/archivo-latin-ext.woff2", "fonts/archivo-latin.woff2", "fonts/caveat-latin-ext.woff2", "fonts/caveat-latin.woff2", "fonts/fuentes.css", "fonts/newsreader-italic-latin-ext.woff2", "fonts/newsreader-italic-latin.woff2", "fonts/newsreader-latin-ext.woff2", "fonts/newsreader-latin.woff2", "fonts/spacemono-400-latin-ext.woff2", "fonts/spacemono-400-latin.woff2", "fonts/spacemono-700-latin-ext.woff2", "fonts/spacemono-700-latin.woff2", "ut1.html", "ut10.html", "ut11.html", "ut12.html", "ut2.html", "ut3.html", "ut4.html", "ut5.html", "ut6.html", "ut7.html", "ut8.html", "ut9.html"];
+const V = 'pjo-20261228-215526';
+const CORE = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "fonts/archivo-latin-ext.woff2", "fonts/archivo-latin.woff2", "fonts/caveat-latin-ext.woff2", "fonts/caveat-latin.woff2", "fonts/fuentes.css", "fonts/newsreader-italic-latin-ext.woff2", "fonts/newsreader-italic-latin.woff2", "fonts/newsreader-latin-ext.woff2", "fonts/newsreader-latin.woff2", "fonts/spacemono-400-latin-ext.woff2", "fonts/spacemono-400-latin.woff2", "fonts/spacemono-700-latin-ext.woff2", "fonts/spacemono-700-latin.woff2", "soluciones.html", "ut1.html", "ut10.html", "ut11.html", "ut12.html", "ut2.html", "ut3.html", "ut4.html", "ut5.html", "ut6.html", "ut7.html", "ut8.html", "ut9.html"];
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
